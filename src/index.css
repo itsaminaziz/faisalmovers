@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #b8860b;
+  --color-gold-light: #d4a52a;
+  --color-gold-dark: #8b6508;
+  --color-charcoal: #1a1a1a;
+  --color-charcoal-light: #2a2a2a;
+  --color-charcoal-dark: #0d0d0d;
+}
+
+html, body, #root {
+  background-color: #0a0a0a;
+  color: #e5e5e5;
+  min-height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #8b6508 0%, #d4a52a 50%, #8b6508 100%);
+}
+
+.btn-gold {
+  background: linear-gradient(to bottom, #d4a52a, #8b6508);
+  color: #1a1a1a;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-gold:hover {
+  background: linear-gradient(to bottom, #e4b53a, #a57818);
+}
+
+.btn-dark {
+  background: linear-gradient(to bottom, #3a3a3a, #1a1a1a);
+  color: #e5e5e5;
+  transition: all 0.2s ease;
+}
+.btn-dark:hover {
+  background: linear-gradient(to bottom, #4a4a4a, #2a2a2a);
+}
+
+.card-elevated {
+  background: linear-gradient(145deg, #1f1f1f, #0f0f0f);
+  border: 1px solid rgba(212, 165, 42, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.card-gold {
+  background: linear-gradient(145deg, #3a2e0a, #5a4614);
+  border: 1px solid rgba(212, 165, 42, 0.4);
+  box-shadow: 0 10px 30px rgba(212, 165, 42, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.nav-link {
+  background: linear-gradient(to bottom, #d4a52a, #8b6508);
+  color: #1a1a1a;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+.nav-link:hover {
+  background: linear-gradient(to bottom, #e4b53a, #a57818);
+  transform: translateY(-1px);
+}
+
+.text-gold {
+  color: #d4a52a;
+}
+.border-gold {
+  border-color: #d4a52a;
+}
+
+input, select, textarea {
+  background: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  color: #e5e5e5;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: border-color 0.2s;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #d4a52a;
+}
+
+.world-map-bg {
+  background: radial-gradient(ellipse at center, #0a1530 0%, #050812 100%);
+}
